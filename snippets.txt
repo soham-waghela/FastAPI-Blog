@@ -1,0 +1,44 @@
+posts:list[dict] = [
+  {
+    "id": 1,
+    "author": "Corey Schafer",
+    "title": "FastAPI is Awesome",
+    "content": "This framework is really easy to use and super fast.",
+    "date_posted": "April 20, 2025"
+  },
+  {
+    "id": 2,
+    "author": "Jane Doe",
+    "title": "Python is Great for Web Development",
+    "content": "Python is a great language for web development, and FastAPI makes it even better.",
+    "date_posted": "April 21, 2025"
+  },
+  {
+    "id": 3,
+    "author": "John Smith",
+    "title": "Getting Started with APIs",
+    "content": "Building APIs becomes much easier when you understand the basics of HTTP requests and responses.",
+    "date_posted": "April 22, 2025"
+  },
+  {
+    "id": 4,
+    "author": "Emily Johnson",
+    "title": "Why I Like FastAPI",
+    "content": "FastAPI provides automatic documentation and makes creating modern APIs simple.",
+    "date_posted": "April 23, 2025"
+  },
+  {
+    "id": 5,
+    "author": "Michael Brown",
+    "title": "Learning Backend Development",
+    "content": "Backend development is an exciting field where you can build powerful applications and services.",
+    "date_posted": "April 24, 2025"
+  },
+  {
+    "id": 6,
+    "author": "Sarah Wilson",
+    "title": "My First FastAPI Project",
+    "content": "I created my first API using FastAPI and learned how routes and endpoints work.",
+    "date_posted": "April 25, 2025"
+  }
+]
